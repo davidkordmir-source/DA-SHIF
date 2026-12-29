@@ -1,5 +1,14 @@
 # هم‌شیفت ۲.۳.۱ — نرم‌افزار مستقل ویندوز برای مدیریت شیفت پرسنل
 
+> **نسخهٔ جاری / Current version: 2.3.1** — نسخهٔ موجود در شاخه.
+>
+> [مرجع نسخه و ثبت دقیق تغییرات](https://github.com/davidkordmir-source/DA-SHIF/blob/331b79c65c19ca1993868e0ebae810b88a219b2f/README.md) · [مشخصات نسخه برای ابزارهای خودکار](CURRENT_VERSION.json)
+>
+> نسخهٔ package.json و README شاخه main برابرند؛ GitHub Release جداگانه ندارد.
+
+پیش از هر انتشار تازه، نسخه را در شاخه‌ها، تگ‌ها و Releases بررسی و این بخش را هم‌زمان با `CURRENT_VERSION.json` به‌روزرسانی کنید. نسخه‌ها و شاخه‌های قبلی بدون حذف یا بازنویسی حفظ شوند.
+
+
 [دانلود مستقیم نصب‌کنندهٔ ویندوز ۲.۳.۱](https://github.com/davidkordmir-source/DA-SHIF/raw/refs/heads/main/downloads/Hamshift-Setup-2.3.1-x64.exe)
 
 ## نصب و اجرا
