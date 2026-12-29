@@ -1,0 +1,13 @@
+{
+  "project": "هم‌شیفت (Hamshift)",
+  "current_version": "2.3.1",
+  "current_branch": "main",
+  "current_commit": "331b79c65c19ca1993868e0ebae810b88a219b2f",
+  "release_documentation": "https://github.com/davidkordmir-source/DA-SHIF/blob/331b79c65c19ca1993868e0ebae810b88a219b2f/README.md",
+  "github_release_tag": null,
+  "git_tag": null,
+  "release_status": "branch_version",
+  "version_evidence": "نسخهٔ package.json و README شاخه main برابرند؛ GitHub Release جداگانه ندارد.",
+  "metadata_updated_utc": "2026-12-29",
+  "maintenance": "Verify branch, tags and released versions before updating this file; update README together. Do not equate packaging branches with source development branches."
+}
